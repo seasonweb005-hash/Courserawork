@@ -18,10 +18,11 @@
 
         #image {
             width: 600px;
+            max-width: 90%;
             height: 400px;
             margin: 30px auto;
             border: 3px solid black;
-            background-color: white;
+            background-color: #333;
             background-image: url('');
             background-size: cover;
             background-position: center;
@@ -30,6 +31,8 @@
             align-items: center;
             font-size: 22px;
             font-weight: bold;
+            color: white;
+            text-shadow: 1px 1px 4px black;
         }
 
         .gallery {
@@ -50,10 +53,15 @@
         .gallery img:hover {
             border-color: blue;
         }
+
+        .gallery img:focus {
+            outline: 3px solid blue;
+            border-color: blue;
+        }
     </style>
 </head>
 
-<body>
+<body onload="addTabFocus()">
 
     <h1>Interactive Photo Gallery</h1>
 
@@ -63,25 +71,38 @@
 
     <div class="gallery">
 
-        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Beautiful mountain landscape"
-            onmouseover="upDate(this)" onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+            alt="Beautiful mountain landscape"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Lake surrounded by mountains"
-            onmouseover="upDate(this)" onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+            alt="Lake surrounded by mountains"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Beautiful nature landscape"
-            onmouseover="upDate(this)" onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+            alt="Beautiful nature landscape"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
         <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
-            alt="Sunlight shining through a forest" onmouseover="upDate(this)" onmouseleave="undo()">
+            alt="Sunlight shining through a forest"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunrise over a green field"
-            onmouseover="upDate(this)" onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+            alt="Sunrise over a green field"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Mountain lake and forest"
-            onmouseover="upDate(this)" onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600"
+            alt="Mountain lake and forest"
+            onmouseover="upDate(this)" onmouseleave="undo()"
+            onfocus="upDate(this)" onblur="undo()">
 
     </div>
+
     <script src="script.js"></script>
 </body>
 
